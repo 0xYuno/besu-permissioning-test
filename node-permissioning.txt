@@ -1,0 +1,18 @@
+### 1. Node permissioning: Node B is NOT on the allowlist
+perm_getNodesAllowlist (Node A):
+{"jsonrpc":"2.0","id":1,"result":["enode://4408695d9dc2d15678ff8bc5e719b429c6472f8e63508abfe3a78258b4ea3dc62ddb3cbd1394f30b898990e1bbd94bfc9ce99335928464ee7e6172764d486085@127.0.0.1:30303"]}
+net_peerCount (Node A), expect 0x0:
+{"jsonrpc":"2.0","id":1,"result":"0x0"}
+net_peerCount (Node B), expect 0x0:
+{"jsonrpc":"2.0","id":1,"result":"0x0"}
+
+### 2. Positive control: add Node B to the allowlist, confirm it now connects
+{"jsonrpc":"2.0","id":1,"result":"Success"}
+{"jsonrpc":"2.0","id":1,"result":true}
+net_peerCount (Node A) after allowlisting Node B, expect 0x1:
+{"jsonrpc":"2.0","id":1,"result":"0x1"}
+net_peerCount (Node B) after allowlisting, expect 0x1:
+{"jsonrpc":"2.0","id":1,"result":"0x1"}
+
+### 3. Account permissioning: Alice is on accounts-allowlist, Bob is not
+{"jsonrpc":"2.0","id":1,"result":["0x0c3b42cb9e9a44c315fc4eb5c9b4d3b07c40da28"]}
