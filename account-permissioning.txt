@@ -1,0 +1,7 @@
+{"jsonrpc":"2.0","id":1,"result":"Success"}--- Alice (in accounts-allowlist) ---
+Alice: SENT and executed, status=1, hash=f245f7e35cc556fe025c1140ae29b68e90c4093f51966486cef8a3c1cb613cbe
+--- Bob (NOT in accounts-allowlist) ---
+Bob: REJECTED -> {'code': -32007, 'message': 'Sender account not authorized to send transactions'}
+--- removing Alice from the allowlist, retrying her transaction ---
+
+Alice (after removal from allowlist): REJECTED -> {'code': -32007, 'message': 'Sender account not authorized to send transactions'}
