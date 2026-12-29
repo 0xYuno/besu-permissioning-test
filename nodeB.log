@@ -1,0 +1,106 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=37745 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+[2m2026-12-28 09:33:25.180+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesu[m[2m | [m[32mStarting Besu
+[m[2m2026-12-28 09:33:26.161+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesu[m[2m | [m[32mRPC HTTP JSON-RPC config: JsonRpcConfiguration{enabled=true, port=8546, host=127.0.0.1, corsAllowedDomains=[], hostsAllowlist=[*], rpcApis=[ETH, NET, WEB3, ADMIN], authenticationEnabled=false, authenticationCredentialsFile=null, authenticationPublicKeyFile=null, tlsConfiguration=Optional.empty, httpTimeoutSec=30, maxActiveConnections=80, maxBatchSize=1024}
+[m[2m2026-12-28 09:33:26.169+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesu[m[2m | [m[32mBonsai cross-block cache enabled for BAL prefetch reading
+[m[2m2026-12-28 09:33:26.170+0800[m[2m | [m[2mmain[m[2m | [m[33mWARN [m[2m | [m[2mBesu[m[2m | [m[33mForcing --bonsai-limit-trie-logs-enabled=false, since it cannot be enabled with --sync-mode=FULL and --data-storage-format=BONSAI.
+[m[2m2026-12-28 09:33:26.190+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesu[m[2m | [m[32mConnecting to 1 static nodes.
+[m[2m2026-12-28 09:33:26.205+0800[m[2m | [m[2mmain[m[2m | [m[33mWARN [m[2m | [m[2mBesu[m[2m | [m[33mForcing price bump for transaction replacement to 0, since min-gas-price is set to 0
+[m[2m2026-12-28 09:33:26.206+0800[m[2m | [m[2mmain[m[2m | [m[33mWARN [m[2m | [m[2mBesu[m[2m | [m[33mForcing tx-pool-min-gas-price=0, since it cannot be greater than the value of min-gas-price
+[m[2m2026-12-28 09:33:26.225+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesu[m[2m | [m[32mjemalloc library not found, memory usage may be reduced by installing it
+[m[2m2026-12-28 09:33:26.276+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesu[m[2m | [m[32m
+####################################################################################################
+#                                                                                                  #
+# Besu version 26.11.3                                                                             #
+#                                                                                                  #
+# Configuration:                                                                                   #
+# Network: Custom genesis file                                                                     #
+# /tmp/work2/repo-besu/config/genesis.json                                                         #
+# Network Id: 4004                                                                                 #
+# Data storage: Bonsai                                                                             #
+# RocksDB max open files: 2180 (derived from available resources)                                  #
+# Sync mode: Full                                                                                  #
+# Sync min peers: 5                                                                                #
+# P2P Discovery: disabled                                                                          #
+# RPC HTTP APIs: ETH,NET,WEB3,ADMIN                                                                #
+# RPC HTTP port: 8546                                                                              #
+# Using LAYERED transaction pool implementation                                                    #
+# Using STACKED worldstate update mode                                                             #
+# Opcode optimizations enabled                                                                     #
+# Parallel transaction processing enabled                                                          #
+# Mempool prewarming disabled                                                                      #
+# BAL pruning enabled (retained BALs: 457568)                                                      #
+#                                                                                                  #
+# Host:                                                                                            #
+# Java: openjdk-java-25                                                                            #
+# Maximum heap size: 1.46 GB                                                                       #
+# OS: linux-x86_64                                                                                 #
+# glibc: 2.39                                                                                      #
+# Total memory: 7.84 GB                                                                            #
+# CPU cores: 2                                                                                     #
+#                                                                                                  #
+# Plugin Registration Summary:                                                                     #
+# No plugins have been registered.                                                                 #
+# TOTAL = 0 of 0 plugins successfully registered.                                                  #
+#                                                                                                  #
+####################################################################################################
+[m[2m2026-12-28 09:33:26.277+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesu[m[2m | [m[32mSecurity Module: localfile
+[m[2m2026-12-28 09:33:26.277+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mVersionMetadata[m[2m | [m[32mLookup version metadata file in data directory: /tmp/work2/repo-besu/dataB
+[m[2m2026-12-28 09:33:26.278+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mVersionMetadata[m[2m | [m[32mNo version data detected. Writing Besu version 26.11.3 to metadata file
+[m[2m2026-12-28 09:33:26.317+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesu[m[2m | [m[32mUsing the native implementation of alt bn128
+[m[2m2026-12-28 09:33:26.318+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesu[m[2m | [m[32mUsing the Java implementation of modexp
+[m[2m2026-12-28 09:33:26.343+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesu[m[2m | [m[32mUsing the native implementation of the signature algorithm
+[m[2m2026-12-28 09:33:26.349+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesu[m[2m | [m[32mUsing the native implementation of the blake2bf algorithm
+[m[2m2026-12-28 09:33:26.436+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesu[m[2m | [m[32mUsing the native BoringSSL implementation of p256verify
+[m[2m2026-12-28 09:33:26.580+0800[m[2m | [m[2mmain[m[2m | [m[33mWARN [m[2m | [m[2mBesu[m[2m | [m[33mForcing price bump for transaction replacement to 0, since min-gas-price is set to 0
+[m[2m2026-12-28 09:33:26.581+0800[m[2m | [m[2mmain[m[2m | [m[33mWARN [m[2m | [m[2mBesu[m[2m | [m[33mForcing tx-pool-min-gas-price=0, since it cannot be greater than the value of min-gas-price
+[m[2m2026-12-28 09:33:26.582+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mKeyPairUtil[m[2m | [m[32mAttempting to load public key from /tmp/work2/repo-besu/config/nodeB.key
+[m[2m2026-12-28 09:33:26.611+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mKeyPairUtil[m[2m | [m[32mLoaded public key 0x4374c2342120de87aad51dcc95e7385b216e8ea39bf0ca80708a341658d10d60013f3f5db3e572d13c50d9932e310b8c1d791f7c0136a06455b5921bb05c30a2 from /tmp/work2/repo-besu/config/nodeB.key
+[m[2m2026-12-28 09:33:26.783+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mProtocolScheduleBuilder[m[2m | [m[32mProtocol schedule created with milestones: [Berlin:0]
+[m[2m2026-12-28 09:33:26.787+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mRocksDBKeyValueStorageFactory[m[2m | [m[32mNo existing database at /tmp/work2/repo-besu/dataB. Using default metadata for new db versionedStorageFormat=BaseVersionedStorageFormat{format=BONSAI, version=4}
+[m[2m2026-12-28 09:33:26.950+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mVersionedFlatDbCacheManager[m[2m | [m[32mCache maintenance will trigger asynchronously after 1000 pending tasks
+[m[2m2026-12-28 09:33:26.957+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mFlatDbStrategyProvider[m[2m | [m[32mFlat db mode found FULL
+[m[2m2026-12-28 09:33:26.960+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mFlatDbStrategyProvider[m[2m | [m[32mDB mode with code stored using code hash enabled = true
+[m[2m2026-12-28 09:33:26.974+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mFlatDbStrategyProvider[m[2m | [m[32mFlat db mode found FULL
+[m[2m2026-12-28 09:33:26.975+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mFlatDbStrategyProvider[m[2m | [m[32mDB mode with code stored using code hash enabled = true
+[m[2m2026-12-28 09:33:27.123+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesuControllerBuilder[m[2m | [m[32mAdding ChainDataPruner to observe block added events
+[m[2m2026-12-28 09:33:27.125+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesuControllerBuilder[m[2m | [m[32mBAL pruning enabled | BALs retained: 457568 | Frequency: 256
+[m[2m2026-12-28 09:33:27.172+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mTransactionPoolFactory[m[2m | [m[32mEnabling transaction pool
+[m[2m2026-12-28 09:33:27.201+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBesuControllerBuilder[m[2m | [m[32mQBFT is configured, creating initial sync for BFT
+[m[2m2026-12-28 09:33:27.202+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBFTPivotSelectorFromPeers[m[2m | [m[32mCreating pivot block selector for BFT node
+[m[2m2026-12-28 09:33:27.247+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mRunnerBuilder[m[2m | [m[32mDetecting NAT service.
+[m[2m2026-12-28 09:33:27.268+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mCompositePeerDiscoveryAgentFactory[m[2m | [m[32mPeer discovery mode: BOTH (requested=BOTH, V4=true, V5=true)
+[m[2m2026-12-28 09:33:27.430+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mRunner[m[2m | [m[32mStarting external services ... 
+[m[2m2026-12-28 09:33:27.430+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mJsonRpcHttpService[m[2m | [m[32mStarting JSON-RPC service on 127.0.0.1:8546
+[m[2m2026-12-28 09:33:27.523+0800[m[2m | [m[2mvert.x-eventloop-thread-1[m[2m | [m[32mINFO [m[2m | [m[2mJsonRpcHttpService[m[2m | [m[32mJSON-RPC service started and listening on 127.0.0.1:8546
+[m[2m2026-12-28 09:33:27.527+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mAutoTransactionLogBloomCachingService[m[2m | [m[32mStarting auto transaction log bloom caching service.
+[m[2m2026-12-28 09:33:27.529+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mLogBloomCacheMetadata[m[2m | [m[32mLookup cache metadata file in data directory: /tmp/work2/repo-besu/dataB/caches
+[m[2m2026-12-28 09:33:27.540+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mRunner[m[2m | [m[32mStarting Ethereum main loop ... 
+[m[2m2026-12-28 09:33:27.540+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mNatService[m[2m | [m[32mNo NAT environment detected so no service could be started
+[m[2m2026-12-28 09:33:27.540+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mNetworkRunner[m[2m | [m[32mStarting Network.
+[m[2m2026-12-28 09:33:27.550+0800[m[2m | [m[2mnioEventLoopGroup-2-1[m[2m | [m[32mINFO [m[2m | [m[2mRlpxAgent[m[2m | [m[32mP2P RLPx agent started and listening on /0.0.0.0:30304.
+[m[2m2026-12-28 09:33:27.552+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mDefaultP2PNetwork[m[2m | [m[32mEnode URL enode://4374c2342120de87aad51dcc95e7385b216e8ea39bf0ca80708a341658d10d60013f3f5db3e572d13c50d9932e310b8c1d791f7c0136a06455b5921bb05c30a2@127.0.0.1:30304?discport=0
+[m[2m2026-12-28 09:33:27.552+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mDefaultP2PNetwork[m[2m | [m[32mNode address 0x4a203a7b4733f9fe54627a850fab816318595687
+[m[2m2026-12-28 09:33:27.574+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mNetworkRunner[m[2m | [m[32mSupported capabilities: [eth/68, eth/69, eth/70, eth/71], [istanbul/100], [snap/1]
+[m[2m2026-12-28 09:33:27.582+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mDefaultSynchronizer[m[2m | [m[32mStarting synchronizer.
+[m[2m2026-12-28 09:33:27.592+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mTransactionPoolFactory[m[2m | [m[32mEnabling transaction handling following initial sync
+[m[2m2026-12-28 09:33:27.613+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mBftMiningCoordinator[m[2m | [m[32mStarting BFT mining coordinator following initial sync
+[m[2m2026-12-28 09:33:27.621+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mFullSyncDownloader[m[2m | [m[32mStarting full sync.
+[m[2m2026-12-28 09:33:27.623+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mFullSyncTargetManager[m[2m | [m[32mUnable to find sync target. Waiting for 5 peers minimum. Currently checking 0 peers for usefulness
+[m[2m2026-12-28 09:33:27.626+0800[m[2m | [m[2mmain[m[2m | [m[32mINFO [m[2m | [m[2mRunner[m[2m | [m[32mEthereum main loop is up.
+[m[2m2026-12-28 09:33:34.219+0800[m[2m | [m[2mEthScheduler-Services-0[m[2m | [m[32mINFO [m[2m | [m[2mTransactionPoolFactory[m[2m | [m[32mNode out of sync, disabling transaction handling
+[m[2m2026-12-28 09:33:34.239+0800[m[2m | [m[2mEthScheduler-Services-0[m[2m | [m[32mINFO [m[2m | [m[2mBftMiningCoordinator[m[2m | [m[32mStopping BFT mining coordinator while we are syncing
+[m[2m2026-12-28 09:33:34.625+0800[m[2m | [m[2mBftProcessorExecutor-QBFT-0[m[2m | [m[32mINFO [m[2m | [m[2mBftProcessor[m[2m | [m[32mShutting down BFT event processor
+[m[2m2026-12-28 09:33:34.724+0800[m[2m | [m[2mEthScheduler-Services-6 (importBlock)[m[2m | [m[32mINFO [m[2m | [m[2mTransactionPoolFactory[m[2m | [m[32mNode is in sync, enabling transaction handling
+[m[2m2026-12-28 09:33:34.745+0800[m[2m | [m[2mEthScheduler-Services-6 (importBlock)[m[2m | [m[32mINFO [m[2m | [m[2mBftMiningCoordinator[m[2m | [m[32mStarting BFT mining coordinator following sync
+[m[2m2026-12-28 09:33:35.030+0800[m[2m | [m[2mEthScheduler-Workers-0[m[2m | [m[32mINFO [m[2m | [m[2mPersistBlockTask[m[2m | [m[32mImported empty block #11 / 0 tx / 0 om / 0 (0.0%) gas / (0xa186281e333c31ab6f895714c14bbb407fd965377bbc397df792467c64516dc8) in 0.000s. Peers: 1
+[m[2m2026-12-28 09:33:37.026+0800[m[2m | [m[2mEthScheduler-Workers-2[m[2m | [m[32mINFO [m[2m | [m[2mPersistBlockTask[m[2m | [m[32mImported empty block #12 / 0 tx / 0 om / 0 (0.0%) gas / (0x9a7e4e6cee5fda5b0561eae5ba405bea18715b56a134f8f7ecb0d93b4eb44c91) in 0.000s. Peers: 1
+[m[2m2026-12-28 09:33:39.025+0800[m[2m | [m[2mEthScheduler-Workers-4[m[2m | [m[32mINFO [m[2m | [m[2mPersistBlockTask[m[2m | [m[32mImported empty block #13 / 0 tx / 0 om / 0 (0.0%) gas / (0x870be95ba5cf1ec664a3f483fca11926b1773fd850798ecc4540cd550a300e49) in 0.000s. Peers: 1
+[m[2m2026-12-28 09:33:41.022+0800[m[2m | [m[2mEthScheduler-Workers-6[m[2m | [m[32mINFO [m[2m | [m[2mPersistBlockTask[m[2m | [m[32mImported empty block #14 / 0 tx / 0 om / 0 (0.0%) gas / (0xdc83df8008a19ca76018cb381883c70307918494516a7ff091b83f541a76698f) in 0.000s. Peers: 1
+[m[2m2026-12-28 09:33:43.024+0800[m[2m | [m[2mEthScheduler-Workers-1[m[2m | [m[32mINFO [m[2m | [m[2mPersistBlockTask[m[2m | [m[32mImported empty block #15 / 0 tx / 0 om / 0 (0.0%) gas / (0x71cdaf759edebf45782bac6886f0fafe9df6584781d285919bf9903ecefc57c9) in 0.000s. Peers: 1
+[m[2m2026-12-28 09:33:45.022+0800[m[2m | [m[2mEthScheduler-Workers-3[m[2m | [m[32mINFO [m[2m | [m[2mPersistBlockTask[m[2m | [m[32mImported empty block #16 / 0 tx / 0 om / 0 (0.0%) gas / (0x2f7029a80f2e157fe5c0aace76d38a0dedcbe48d9eed3828f1119dbe72f20361) in 0.000s. Peers: 1
+[m[2m2026-12-28 09:33:47.022+0800[m[2m | [m[2mEthScheduler-Workers-5[m[2m | [m[32mINFO [m[2m | [m[2mPersistBlockTask[m[2m | [m[32mImported empty block #17 / 0 tx / 0 om / 0 (0.0%) gas / (0x7e05451df8acec51d050c14e8ba9a751ca27759da0da749def811f643baae344) in 0.000s. Peers: 1
+[m[2m2026-12-28 09:33:49.023+0800[m[2m | [m[2mEthScheduler-Workers-7[m[2m | [m[32mINFO [m[2m | [m[2mPersistBlockTask[m[2m | [m[32mImported empty block #18 / 0 tx / 0 om / 0 (0.0%) gas / (0xd9390a531e4fe189107d8232ba62f76d45cfa1c908c7c2079b00954e4696ecc9) in 0.000s. Peers: 1
+[m[2m2026-12-28 09:33:51.097+0800[m[2m | [m[2mEthScheduler-Workers-1[m[2m | [m[32mINFO [m[2m | [m[2mPersistBlockTask[m[2m | [m[32mImported block #19 / 1 tx / 0 om / 21,000 (0.0%) gas / (0xd394bb74c4db26dcb12df47aa812441091084791744b15b24ec7e34be9d828f3) in 0.000s. Peers: 1
+[m[2m2026-12-28 09:33:53.017+0800[m[2m | [m[2mEthScheduler-Workers-3[m[2m | [m[32mINFO [m[2m | [m[2mPersistBlockTask[m[2m | [m[32mImported empty block #20 / 0 tx / 0 om / 0 (0.0%) gas / (0x89e580c4d0dfc922df72e0b18ca63d0ced1d7bb187dd2612bdaa2026f4d3ac87) in 0.000s. Peers: 1
+[m
