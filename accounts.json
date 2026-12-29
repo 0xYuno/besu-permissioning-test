@@ -1,0 +1,21 @@
+{
+  "validator_signer": {
+    "address": "0xAE1FF61911996E9977867F58DC7ddf4C1fC42A7A",
+    "key": "cccaaaed931498826f3a82743b05197bf04bd6438fd6df9781f1d9bc97d0caed"
+  },
+  "alice_allowed": {
+    "address": "0x0c3b42cB9E9a44C315fC4EB5C9b4d3b07c40da28",
+    "key": "c2e8613ac703f7710ded70b5221d9abcc3953f5a157bf9ba88bb59e1e6cfda65",
+    "pubkey": "0xce162ab4ad6ab8f2aa9c28f444e02fd23dc12ce40042e5ee6c59eb051edd72d79b6910b4dd20491fc114a99655ae30955bc3f84373e1e24023fda2def29dd7da"
+  },
+  "bob_not_allowed": {
+    "address": "0x67edA69F03dc271a74b95ea2570B23a90Fa98A99",
+    "key": "6fafd3e1da368dad34e61f134c4cdc3070263a66df9328770ff01107c363510f",
+    "pubkey": "0x909340b4c1f8a73d20417e61621e53cc3210979a98892f01fdc5e93d20fb7c9e297c9f2dc162a6e8d3dc6877c2ab0102217c6a4a6afed4985520f383b7a35392"
+  },
+  "carol_node_only": {
+    "address": "0x4A203A7B4733F9fE54627A850fAb816318595687",
+    "key": "14f82596784c6891ca870c89c997a9edab49375ebfa61cc188b29541d4f11351",
+    "pubkey": "0x4374c2342120de87aad51dcc95e7385b216e8ea39bf0ca80708a341658d10d60013f3f5db3e572d13c50d9932e310b8c1d791f7c0136a06455b5921bb05c30a2"
+  }
+}
